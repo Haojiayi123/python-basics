@@ -1,0 +1,5 @@
+a = input('请输入第一个整数：')
+b = input('请输入第二个整数：')
+A = int(a)
+B = int(b)
+print(A + B, A - B, A * B)

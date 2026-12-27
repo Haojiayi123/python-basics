@@ -1,0 +1,15 @@
+week = ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')
+print(week, len(week))
+a = (5)
+b = (5,)
+print(a, b)
+print(type(a), type(b))
+print(week[:3])
+print(type(week[:3]))
+week = list(week)
+week[0] = 'MON'
+week = tuple(week)
+print(week)
+print('Mon' in week)
+for day in week:
+    print(day)
