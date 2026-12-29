@@ -1,0 +1,5 @@
+the quick brown fox
+jumps over the lazy dog
+python is fun
+ai inference optimization
+hello world
