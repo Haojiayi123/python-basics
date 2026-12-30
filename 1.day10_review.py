@@ -11,10 +11,6 @@ try:
 except ValueError as e:
     print(e)
 
-
-
-
-
 class Dog:
     def __init__(self, name, tricks):
         self.name = name
@@ -27,10 +23,6 @@ dog1.learn('看门')
 dog2 = Dog('小黄', [])
 dog2.learn('拉雪橇')
 
-
-
-
-
 with open('lines.txt', 'r') as f:
     words1 = []
     for line in f:
@@ -39,9 +31,6 @@ with open('lines.txt', 'r') as f:
     words1 = sorted(words1, key = len)
     for i in range(3):
         print(f'{len(words1[i])}:{words1[i]}')
-
-
-
 
 with open('lines.txt', 'r') as f:
     words2 = []
@@ -53,21 +42,9 @@ with open('lines.txt', 'r') as f:
             words2.append(word)
     print(words2.count('the'))
 
-
-
 names = ['hao', 'li', 'wang']
 scores = [88, 92, 79, 61]   
 for pair in zip(names, scores):
     print(pair[0], pair[1])
-
-
-
-s = sorted([3, 1, 2])
-print(s)
-p = print('hi')
-print(p)
-q = s.append(4)
-print(q)
-
 
 
