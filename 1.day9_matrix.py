@@ -23,6 +23,26 @@ class Matrix:
             ma.append(row)
             row = []
         return Matrix(ma)
+
+    def mul(self, other):
+        row = []
+        ma = []
+        num = 0
+        if len(self.data[0]) != len(other.data):
+            raise ValueError("Matrix dimensions do not match")
+        new_other = list(zip(*other.data))        
+        for row1 in self.data:
+            for row2 in new_other:
+                for l1, l2 in zip(row1, row2):
+                    num += l1 * l2
+                row.append(num)
+                num = 0
+            ma.append(row)
+            row = []
+        return Matrix(ma)
+            
+            
+            
         
             
         
@@ -43,3 +63,12 @@ try:
     print(m.elem(3, 4))
 except IndexError as e:
     print(e)
+
+m1 = Matrix([[1, 2, 3],
+             [4, 5, 6]])
+m2 = Matrix([[1, 3, 5, 2],
+             [2, 4, 6, 1],
+             [7, 8, 9, 1]])
+print('\n\n\n\n')
+m3 = m1.mul(m2)
+m3.show()
