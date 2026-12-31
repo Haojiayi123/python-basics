@@ -33,8 +33,8 @@ class Matrix:
         new_other = list(zip(*other.data))        
         for row1 in self.data:
             for row2 in new_other:
-                for l1, l2 in zip(row1, row2):
-                    num += l1 * l2
+                for a, b in zip(row1, row2):
+                    num += a * b
                 row.append(num)
                 num = 0
             ma.append(row)
